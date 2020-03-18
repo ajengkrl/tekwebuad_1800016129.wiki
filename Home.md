@@ -7,8 +7,6 @@ Dalam kalimat yang lebih sederhana, Node.js merupakan perangkat lunak yang beker
 
 ### Langkah-langkah install Node JS dan NPM pada windows
 1.       Download Node.JS Installer pada website resminya di https://nodejs.org/en/download/
-https://github.com/ajengkrl/tekwebuad_1800016129.wiki.git
-
 2.       Jalankan file msi yang sudah didownload.
 3.       Ikuti petunjuk dan tunggu sampai installasi selesai
 4.       Lalu restart komputer agar node js dapat terinstall dengan sempurna
