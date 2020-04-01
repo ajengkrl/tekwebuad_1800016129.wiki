@@ -28,7 +28,11 @@
 ![9](https://user-images.githubusercontent.com/62319893/77842309-e8b12280-71ba-11ea-8a03-7c3f0972df5c.png)
 13. Kemudian pindahan file index pda folder src pada bagian folder app
 ![11](https://user-images.githubusercontent.com/62319893/77842312-eea70380-71ba-11ea-929a-a36044f91e89.png)
+14. Kemudian membuat file html baru dengan nama halaman-utama
 
+15. Apabila kita ingin memanggil file halaman-utama pada local host dapat dengan mengganti nama pada template dengan nama file halaman-utama pada componend.ts
+
+16. Kemudian kita git bash pada folder yang file-nya akan kita upload pada git hub, sebelumnya saya pernah memasukkan file dan dan keluaran nya _fatal:remote origin already exist_ Kemudian saya cek repository yang sudah memilik remote lalu saya ganti dari origin menjadi github saya push github master
 
 
 
