@@ -74,3 +74,8 @@ Routing adalah salah satu fitur angular dimana routing ini biasanya digunakan un
 ![home](https://user-images.githubusercontent.com/62319893/78178780-5fd00a80-748a-11ea-96f5-8e58c9d49fae.PNG)
 ![student](https://user-images.githubusercontent.com/62319893/78178783-6068a100-748a-11ea-830f-96fa71e38b4f.PNG)
 ![teacher](https://user-images.githubusercontent.com/62319893/78178800-63fc2800-748a-11ea-91ed-ab4c440b0815.PNG)
+
+Kemudian Upload semua file ke git hub dengan cara :
+1. Gitbash folder tekweb1800016129 lalu ketik perintah git init >> git status >> git commit -m "second commit" >> git remote >> git push github master
+
+2. Akan muncul pada git hub kita seperti dibawah ini:
