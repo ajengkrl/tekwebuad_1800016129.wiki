@@ -1,4 +1,6 @@
 ## **Membuat Buku Alamat**
+Nama : Ajeng Kurnia Ilahi
+Nim  : 1800016129
 A.	**Memulai Angular**
 1.	Instal angular dan NodeJs terlebih dahulu apabila belum mempunyai instalasi tersebut.
 2.	Membuat project baru pada angular dengan menggunakan CMD  NodeJS >>ng new buku-alamat untuk membuat project buku-alamat >>ketik y unuk mangatur navigasi halaman >> pilih CSS untuk style desain>>lalu jalankan cd buku-alamat
