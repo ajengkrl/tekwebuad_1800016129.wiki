@@ -584,6 +584,7 @@ S.	**Upload File Ke Github**
 ![97 git status nya](https://user-images.githubusercontent.com/62319893/80083692-19993300-8580-11ea-85b5-aa429c4edef9.PNG)
 
 5.	Kemudian git commit -m “first commit” >> git remote add origin (link gihutb) >>git remote >> git remote rename origin github (sya menjalan kan perinth ini karena melalui link Https tidak bisa jadi saya menggunkan link SSH >> git remote add github (link github ) >> git push -u github master.
+
 ![98 akhir](https://user-images.githubusercontent.com/62319893/80083697-1a31c980-8580-11ea-8e4a-5ad22febf3ae.PNG)
 
 
