@@ -26,7 +26,8 @@ Pada saat mengerjakan terdapat kendala ketika menyambungkan file html dan php ti
 
 ![errror taanpa html](https://user-images.githubusercontent.com/62319893/84574920-f5194480-add3-11ea-957b-48cb49518771.PNG)
 
+kemudian saat saya menambahkan html juga tidak muncul dikarenakan saat saya membuka tidak dengan localhost tapi langsung pada file yang dituju dan mengakibatkan output seperti ini:
+
+![error biodata129](https://user-images.githubusercontent.com/62319893/84575161-71605780-add5-11ea-9f57-2cd2a926345c.PNG)
 
 
-
-Kemudian pada file.php saya beri kodingan html seperti diatas dan bisa memunculkan hasilnya
