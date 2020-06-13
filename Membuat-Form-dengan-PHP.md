@@ -53,3 +53,7 @@ kemudian saat saya menambahkan html juga tidak muncul dikarenakan saat saya memb
 Upload Ke GitHUb
 TUgas yang telah kita selesaikan akan kita upload file nya pada GIT HUB. Dalam mengaplod file ke github kita bisa menggunakan 2 cara dengan melakuan gitBush file yang akan kita upload atau dengan menarik file kedalam commmit sehingga file tadi terupload pada github kita.
 
+![commit](https://user-images.githubusercontent.com/62319893/84576613-50e9ca80-ade0-11ea-86dc-d3eb1c2283a0.PNG)
+![uwuu upload](https://user-images.githubusercontent.com/62319893/84576614-52b38e00-ade0-11ea-889c-f745cfad6d79.PNG)
+
+
