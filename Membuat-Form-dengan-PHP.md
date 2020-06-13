@@ -50,4 +50,6 @@ kemudian saat saya menambahkan html juga tidak muncul dikarenakan saat saya memb
 
 ![error biodata129](https://user-images.githubusercontent.com/62319893/84575161-71605780-add5-11ea-9f57-2cd2a926345c.PNG)
 
+Upload Ke GitHUb
+TUgas yang telah kita selesaikan akan kita upload file nya pada GIT HUB. Dalam mengaplod file ke github kita bisa menggunakan 2 cara dengan melakuan gitBush file yang akan kita upload atau dengan menarik file kedalam commmit sehingga file tadi terupload pada github kita.
 
