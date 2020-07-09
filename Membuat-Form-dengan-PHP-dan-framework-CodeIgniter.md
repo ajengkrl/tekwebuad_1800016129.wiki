@@ -1,0 +1,33 @@
+Untuk membuat Form Login  (username/email, password )dengan framework CodeIgniter. Yang kita lakukan pertama yaitu membuka xampp dan mengaktifkan mysql dan apache. 
+Lalu ketik pada search folder dengan CMD lalu enter.
+Kemudian membuat data base pada phpmyadmin .
+Lalu tambahkan data pada table tersebut.
+Kemudian membuka Framework yang sudah kita download lalu ganti nama foldernya menjadi loginforms.
+Kemudian pada app>Config>Database.php kita edit isi pada nama database dan host name yang kita gunakan.
+Kemudian kita konfigurasi pada bagian Model, View dan Controller (MVC).
+1.	Membuat file baru pada controller dengan nama Login.php
+Pada class controller login.php ini adalah controller untuk login user. Terdapat beberapa function diantaranya:
+Fungsi __construct(), fungsi ini untuk meload model login. Semua fungsi yang lain dapat menggunakan model yang diload dari fungsi ini.
+Kemudian terdapat fungsi index(), sebagai fungsi utama pada controller login. Fungsi ini akan menampilkan halaman login yang diambil dari view beranda.php. Namun apabila terdapat kiriman form saat tombol login diklik, maka akan dikerjakan validasi form.
+Dengan mengecek database pada fungsi check_database(), apabila sesuai maka setiap field pada database seperti nama,username, dan email akan di set ke variabel session. dan halaman akan diarahkan ke halaman user. Namun bila validasi form gagal akan menampilkan pemberitahuan ‘Username atau Password salah’
+Terakhir terdapat fungsi logout_proses(), fungsi ini sebagai fungsi untuk logout dimana akan di dikosongkan (unset) variabel session. kemudian halaman akan langsung diarahkan ke halaman login kembali.
+
+2.	Membuat file baru pada controller dengan nama User.php
+Validasi ini berfungsi untuk mencegah pengguna masuk pada halaman user tanpa melalui login. Sistem akan mengecek apakah pengguna sudah login atau belum jika belum maka kan menampilkan pemberitahuan bahwa user tersebut harus login terlebi dahulu.
+Namun apabila user sudah login maka akan diambil setiap nilai session seperti username,nama dan email. Nantinya variabel ini akan diparsing ke view user_login.php.
+
+3.	Membuat file baru pada model dengan nama M_user.php
+
+Pada bagian Model login ini berfungsi untuk mengambil data user yang ada didalam tabel user yang mengacu pada username dan password saat pengguna login dihalaman login.
+4.	Membuat file baru pada view dengan nama user_login.php
+
+View v_login berfungsi untuk menampilkan form login untuk pengguna memasukan username dan password untuk melakukan login.
+5.	Membuat file baru dengan nama beranda.php
+
+View beranda.php berfungsi untuk menampilkan halaman user setelah pengguna login maka akan diarahkan kehalaman ini. Halaman ini menampilkan ucapan selamat datang kepada user yang telah login. Dengan menampilkan variabel seperti nama,username.
+Terdapat juga tombol logout ketika pengguna mengklik tombol ini maka function logout_proses pada controller login akan dijalankan, sehingga pengguna akan logout dan variabel session akan dikosongkan.
+
+
+
+ 
+
