@@ -73,3 +73,7 @@ Output
 ![13 pencet logot kembali login](https://user-images.githubusercontent.com/62319893/87075203-2d346b80-c24a-11ea-9168-6786a47e35db.PNG)
 
 Lalu Upload pad Git Hub
+
+![gitbash](https://user-images.githubusercontent.com/62319893/87081287-47267c00-c253-11ea-9a6f-99f3e0a44181.PNG)
+![bukti upload](https://user-images.githubusercontent.com/62319893/87081293-4a216c80-c253-11ea-9c2e-ec1720a62fae.PNG)
+
