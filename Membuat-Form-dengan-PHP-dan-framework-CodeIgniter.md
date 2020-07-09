@@ -71,3 +71,5 @@ Output
  
 4. Menekan LogOut kembali ke tampilan LogIn
 ![13 pencet logot kembali login](https://user-images.githubusercontent.com/62319893/87075203-2d346b80-c24a-11ea-9168-6786a47e35db.PNG)
+
+Lalu Upload pad Git Hub
