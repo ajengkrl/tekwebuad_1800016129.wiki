@@ -82,3 +82,7 @@ KENDALA :
 Ketika membuka localhost:8080 hanya loading saja, kemudian ketika port pada apache telah diganti juga tetap sama. Lalu ketika dapat diakses ada peberitahuan bahwa file rewrite.php tidak ada pada file system >command kemudian setelah ditambahkan masih belum bisa. Dan penyebab utamanya file rewrite.pp telah di block anti virus yang dimiliki oleh pc saya. Lalu saya hapus dan localhost:8080 dapat diakses kembali.
 
 Upload Pada GitHub   
+Kali ini saya post file menggunakan upload file dimana file tersebut file yang ditambahkan dan diedit dalam penambahan pebuatan login from dengan CRUD
+![upload git](https://user-images.githubusercontent.com/62319893/87804354-f2e85100-c87d-11ea-9fef-1bd12bdb19cf.PNG)
+![1 uip](https://user-images.githubusercontent.com/62319893/87804361-f54aab00-c87d-11ea-87f5-e204b21e7062.PNG)
+![2 uip](https://user-images.githubusercontent.com/62319893/87804367-f7ad0500-c87d-11ea-8957-553c2e7d9179.PNG)
