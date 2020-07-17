@@ -41,3 +41,40 @@ Jadi untuk membuat Login Form dengan CRUD ini kita tinggal melanjutkan project k
 ![5 user model](https://user-images.githubusercontent.com/62319893/87796994-54a3bd80-c874-11ea-9c7e-909b6635b68a.PNG)
 ![6 user model](https://user-images.githubusercontent.com/62319893/87797017-5cfbf880-c874-11ea-9ff1-f167ff54434d.PNG)
 
+OUTPUT:
+1. LOGIN berhasil
+![11 login ok](https://user-images.githubusercontent.com/62319893/87797114-7604a980-c874-11ea-8118-a528cd6ab948.PNG)
+
+2. LOGIN gagal karena email salah
+![12 login nggk ok](https://user-images.githubusercontent.com/62319893/87797118-7735d680-c874-11ea-8578-3481c194e297.PNG)
+
+3. LOGIN gagal karna email atau password salah
+![13 login pw sla](https://user-images.githubusercontent.com/62319893/87797124-79983080-c874-11ea-9e5f-ea6ca089442c.PNG)
+
+4. Masuk beranda
+![14 beranda ok](https://user-images.githubusercontent.com/62319893/87796798-08f11400-c874-11ea-936a-2e0b4172257c.PNG)
+
+5. Ketika klik edit
+![15 klik edit](https://user-images.githubusercontent.com/62319893/87796821-13131280-c874-11ea-8bd3-5931587cc160.PNG)
+
+6. Mengedit email dari niajeng menjadi ajengnia@uad.id
+![16 ubah ajeng nia](https://user-images.githubusercontent.com/62319893/87796863-2625e280-c874-11ea-91e4-0f2b35387189.PNG)
+
+7. Email berhasil diubah
+![17 terubahh](https://user-images.githubusercontent.com/62319893/87796877-2aea9680-c874-11ea-9d0b-a20b8fa000a8.PNG)
+
+8. Ketika klik delete data yang diinginkan
+![18  ketik mau hapus](https://user-images.githubusercontent.com/62319893/87796892-3211a480-c874-11ea-99c7-db3f82a7d52e.PNG)
+
+9. Data yang dipilih berhasil terhapus
+![19 sudah terhapus](https://user-images.githubusercontent.com/62319893/87796895-3342d180-c874-11ea-813a-d9070cfa08c1.PNG)
+
+10. Ketika klik menambahkan data
+![20 klik menambahkan data](https://user-images.githubusercontent.com/62319893/87796900-35a52b80-c874-11ea-9cce-013d0d47e39d.PNG)
+
+11. Menambahkan data contoh: data marni
+![21 tambah data marni](https://user-images.githubusercontent.com/62319893/87796905-36d65880-c874-11ea-93c3-9e5b1a13a2f8.PNG)
+
+12. Tampilan berhasil menambahkan
+![22 marni sudah  tbh](https://user-images.githubusercontent.com/62319893/87796919-3b027600-c874-11ea-8904-fbe9ee9d15b0.PNG)
+
