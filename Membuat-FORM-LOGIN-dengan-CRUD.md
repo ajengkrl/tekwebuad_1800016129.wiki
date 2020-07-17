@@ -78,3 +78,7 @@ OUTPUT:
 12. Tampilan berhasil menambahkan
 ![22 marni sudah  tbh](https://user-images.githubusercontent.com/62319893/87796919-3b027600-c874-11ea-8904-fbe9ee9d15b0.PNG)
 
+KENDALA :
+Ketika membuka localhost:8080 hanya loading saja, kemudian ketika port pada apache telah diganti juga tetap sama. Lalu ketika dapat diakses ada peberitahuan bahwa file rewrite.php tidak ada pada file system >command kemudian setelah ditambahkan masih belum bisa. Dan penyebab utamanya file rewrite.pp telah di block anti virus yang dimiliki oleh pc saya. Lalu saya hapus dan localhost:8080 dapat diakses kembali.
+
+Upload Pada GitHub   
