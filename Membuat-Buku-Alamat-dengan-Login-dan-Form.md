@@ -90,3 +90,4 @@ OUTPUT ADMIN/MENU CRUD
 ![detailnya](https://user-images.githubusercontent.com/62319893/88688057-2ef39f80-d123-11ea-9b41-238ebb95e89f.PNG)
 ![ketik titik 3](https://user-images.githubusercontent.com/62319893/88688059-2f8c3600-d123-11ea-88a4-b8ed61583f46.PNG)
 
+Uplod Github pada kali ini saya upload dengn cara upload file dikarenakan saat saya meng gitbash file terjadi error yaitu diktakan bahwa working tree clean
