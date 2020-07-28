@@ -80,4 +80,8 @@ Langkah -langkah yang diambil dalam pembuatan Buku Alamat ini saya membuat  List
 28. Membuat data base pada phpmydmin
 daabase
 
-OUTPUT
+OUTPUT LOGIN
+
+
+OUTPUT ADMIN/MENU CRUD
+
